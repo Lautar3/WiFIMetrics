@@ -1,18 +1,16 @@
-# 📡 WiFiMetrics
+# WiFiMetrics
 
 **Calculadora de Presupuesto de Enlace RF y Propagación Inalámbrica (100 % Offline)**
 
 Aplicación móvil desarrollada en **React Native (Expo)** como **Trabajo Final Integrador (TFI)** para la cátedra **Comunicación de Datos — Unidad 3 (Atenuación, Distorsión y Ruido)** de la **Universidad Tecnológica Nacional (UTN) — Facultad Regional Tucumán (Extensión Áulica Concepción)**.
 
----
 
-## 🎯 Objetivo del Proyecto
+## Objetivo del Proyecto
 
 Trasladar los modelos matemáticos de propagación inalámbrica, atenuación y ruido térmico vistos en la Unidad 3 a una herramienta móvil portátil, didáctica y sin dependencia de conexión a internet, permitiendo diseñar enlaces WiFi, validar casos prácticos de cátedra y exportar reportes técnicos documentados.
 
----
 
-## ✨ Funcionalidades Principales
+## Funcionalidades Principales
 
 * **Simulador de Presupuesto de Enlace (Link Budget):**
   * Cálculo en tiempo real de **PIRE**, Pérdida en Espacio Libre ($L_0$), atenuación por obstáculos físicos, **RSSI**, **Margen de Recepción**, **Ruido Térmico** ($N$) y **SNR**.
@@ -33,9 +31,8 @@ Trasladar los modelos matemáticos de propagación inalámbrica, atenuación y r
 * **Interfaz Adaptativa:**
   * Selector de **Modo Claro / Modo Oscuro** persistente y soporte completo de zona segura (*Safe Area*) en Android.
 
----
 
-## 📐 Modelos Matemáticos Implementados
+## Modelos Matemáticos Implementados
 
 * **Decibel relativo y potencia absoluta:**
   $$\text{dB} = 10 \cdot \log_{10}\left(\frac{P_o}{P_i}\right) \qquad P(\text{dBm}) = 10 \cdot \log_{10}\left(\frac{P_{\text{mW}}}{1\text{ mW}}\right)$$
@@ -48,18 +45,16 @@ Trasladar los modelos matemáticos de propagación inalámbrica, atenuación y r
 * **Ruido Térmico (Johnson-Nyquist) y SNR:**
   $$N(\text{W}) = k \cdot T \cdot B \qquad \text{SNR (dB)} = \text{RSSI} - N(\text{dBm})$$
 
----
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 * **Framework:** React Native + Expo (SDK 58)
 * **Visualización:** `react-native-svg`
 * **Generación de PDF:** `expo-print` & `expo-sharing`
 * **Persistencia y UI:** `@react-native-async-storage/async-storage`, `react-native-safe-area-context`, `@expo/vector-icons`
 
----
 
-## 🚀 Instalación y Ejecución Local
+## Instalación y Ejecución Local
 
 1. Clonar el repositorio:
    ```bash
